@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Website Personal Diah Pajarika - Mahasiswa Informatika di Universitas Hindu Negeri I Gusti Bagus Sugriwa Denpasar">
+    <title>Diah Pajarika ♡ Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+</head>
+
+<body>
+
+    <!-- Dekorasi Background -->
+    <div class="bg-decoration">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Overlay Menu Mobile -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🌸</span>
+                <span>Diah P.</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-text">
+                <p class="greeting">
+                    <span class="wave">👋</span>
+                    Halo, Selamat datang!
+                </p>
+                <h1>
+                    Saya <span class="highlight">Diah Pajarika</span>
+                </h1>
+                <p class="tagline">
+                    Mahasiswa Informatika di Universitas Hindu Negeri I Gusti Bagus Sugriwa Denpasar
+                    <span class="emoji-bounce">✨</span>
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">
+                        Kenali Saya 💖
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Hubungi 💌
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-frame">
+                    <img src="image/darl-30.jpg" alt="Foto Diah Pajarika" loading="eager">
+                    <span class="profile-decoration">🌸</span>
+                    <span class="profile-decoration">💕</span>
+                    <span class="profile-decoration">✨</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about" id="about">
+        <div class="section-header reveal">
+            <span class="section-badge">🎀 Tentang Saya</span>
+            <h2>Sedikit Cerita Tentang Saya</h2>
+            <p>Mengenal lebih dekat siapa saya dan perjalanan saya di dunia teknologi</p>
+        </div>
+        <div class="about-content">
+            <div class="about-card reveal delay-1">
+                <div class="card-icon">👩‍💻</div>
+                <h3>Siapa Saya?</h3>
+                <p>
+                    Hai! Saya <strong>Diah Pajarika</strong>, seorang mahasiswa
+                    <strong>Informatika</strong> yang bersemangat di bidang teknologi
+                    dan pemrograman. Saya percaya bahwa teknologi bisa mengubah dunia
+                    menjadi tempat yang lebih baik, dan saya ingin menjadi bagian dari
+                    perubahan itu! 🌟
+                </p>
+            </div>
+            <div class="about-card reveal delay-2">
+                <div class="card-icon">🎓</div>
+                <h3>Informasi Akademik</h3>
+                <ul>
+                    <li>
+                        <span class="info-label">Nama</span>
+                        Diah Pajarika
+                    </li>
+                    <li>
+                        <span class="info-label">Prodi</span>
+                        Informatika
+                    </li>
+                    <li>
+                        <span class="info-label">Universitas</span>
+                        UHN I Gusti Bagus Sugriwa Denpasar
+                    </li>
+                    <li>
+                        <span class="info-label">Hobi</span>
+                        Coding, Belajar Hal Baru ✨
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="skills" id="skills">
+        <div class="section-header reveal">
+            <span class="section-badge">💪 Keahlian</span>
+            <h2>Bahasa Pemrograman</h2>
+            <p>Beberapa bahasa pemrograman yang saya kuasai</p>
+        </div>
+        <div class="skills-grid">
+
+            <!-- Skill: C++ -->
+            <div class="skill-card reveal delay-1">
+                <div class="skill-icon">
+                    <img src="image/c++.png" alt="C++ Logo">
+                </div>
+                <h3>C++</h3>
+                <p>Bahasa pemrograman powerful untuk algoritma dan struktur data</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-level="75"></div>
+                </div>
+                <div class="skill-level-label">
+                    <span>Pemula</span>
+                    <span>75%</span>
+                </div>
+            </div>
+
+            <!-- Skill: Python -->
+            <div class="skill-card reveal delay-2">
+                <div class="skill-icon">
+                    <img src="image/python.png" alt="Python Logo">
+                </div>
+                <h3>Python</h3>
+                <p>Bahasa serbaguna untuk data science, AI, dan scripting</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-level="70"></div>
+                </div>
+                <div class="skill-level-label">
+                    <span>Pemula</span>
+                    <span>70%</span>
+                </div>
+            </div>
+
+            <!-- Skill: SQL -->
+            <div class="skill-card reveal delay-3">
+                <div class="skill-icon">
+                    <img src="image/sql-fix.png" alt="SQL Logo">
+                </div>
+                <h3>SQL</h3>
+                <p>Bahasa query untuk mengelola dan menganalisis database</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-level="65"></div>
+                </div>
+                <div class="skill-level-label">
+                    <span>Pemula</span>
+                    <span>65%</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects" id="projects">
+        <div class="section-header reveal">
+            <span class="section-badge">🚀 Proyek</span>
+            <h2>Proyek & Pengalaman</h2>
+            <p>Beberapa proyek dan pengalaman belajar saya</p>
+        </div>
+        <div class="projects-grid">
+
+            <div class="project-card reveal delay-1">
+                <div class="project-emoji">🔢</div>
+                <h3>Program Kalkulator</h3>
+                <p>Membuat program kalkulator sederhana dengan operasi aritmatika dasar menggunakan C++</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">C++</span>
+                    <span class="tech-tag">Algoritma</span>
+                </div>
+            </div>
+
+            <div class="project-card reveal delay-2">
+                <div class="project-emoji">📊</div>
+                <h3>Analisis Data Sederhana</h3>
+                <p>Mengolah dan memvisualisasikan data menggunakan Python dan library populer</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Data Analysis</span>
+                </div>
+            </div>
+
+            <div class="project-card reveal delay-3">
+                <div class="project-emoji">🗃️</div>
+                <h3>Manajemen Database</h3>
+                <p>Merancang dan mengelola database sederhana untuk sistem informasi mahasiswa</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">SQL</span>
+                    <span class="tech-tag">Database</span>
+                </div>
+            </div>
+
+            <div class="project-card reveal delay-4">
+                <div class="project-emoji">🌐</div>
+                <h3>Website Personal</h3>
+                <p>Membuat website portfolio pribadi dengan desain modern dan responsif</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact" id="contact">
+        <div class="section-header reveal">
+            <span class="section-badge">💌 Kontak</span>
+            <h2>Ayo Terhubung!</h2>
+            <p>Jangan ragu untuk menghubungi saya</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-card reveal">
+                <div class="contact-emoji">💕</div>
+                <h3>Mari Berkenalan!</h3>
+                <p>Saya selalu terbuka untuk diskusi, kolaborasi, atau sekadar ngobrol tentang teknologi!</p>
+                <div class="contact-links">
+                    <a href="mailto:haiiiilove600@gmail.com" class="contact-link">
+                        <span class="link-icon"><img src="image/gmail.png" alt="Email"></span>
+                        <span>haiiiilove600@gmail.com</span>
+                    </a>
+                    <a href="https://www.instagram.com/ddiahpm/" class="contact-link" target="_blank" rel="noopener">
+                        <span class="link-icon"><img src="image/ig.png" alt="Instagram"></span>
+                        <span>@ddiahpm</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/diah-pajarika-9444ba315" class="contact-link" target="_blank"
+                        rel="noopener">
+                        <span class="link-icon"><img src="image/linkin.png" alt="LinkedIn"></span>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <p>
+            Dibuat dengan <span class="footer-heart">♡</span> oleh Diah Pajarika &copy; 2026
+        </p>
+    </footer>
+
+    <!-- Tombol Scroll ke Atas -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
